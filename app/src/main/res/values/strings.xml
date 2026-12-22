@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Car Automation</string>
+    <string name="flows">Flows</string>
+    <string name="new_flow">New Flow</string>
+    <string name="edit_flow">Edit Flow</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="execute">Execute</string>
+    <string name="add_block">Add Block</string>
+    <string name="flow_name">Flow Name</string>
+    <string name="description">Description</string>
+</resources>
